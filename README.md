@@ -6,6 +6,10 @@ This project documents the foundational setup and implementation of a cloud-base
 ---
 ![Lab-structure.png](Lab%20structure.png)
 
+As the diagram shows, the Kali Linux machine will attack windows services. The wazuh agent installed on windows will detect all traffic and send to the Wazuh manager via the internet.
+
+I, the SOC analyst, will create rules for detection ensuring that no event goes without being detected. Additionally, I will implement mitigation strategies to harden my windows victim machine.
+
 ## 🏗️ Phase 1: Infrastructure & SIEM Deployment
 
 ### [Setting Up Wazuh in Azure](./01_Infrastructure/Azure_Provisioning.md)
