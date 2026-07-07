@@ -10,6 +10,8 @@ As the diagram shows, the Kali Linux machine will attack windows services. The w
 
 I, the SOC analyst, will create rules for detection ensuring that no event goes without being detected. Additionally, I will implement mitigation strategies to harden my windows victim machine.
 
+# The implementation phases:
+
 ## 🏗️ Phase 1: Infrastructure & SIEM Deployment
 
 ### [Setting Up Wazuh in Azure](./01_Infrastructure/Azure_Provisioning.md)
