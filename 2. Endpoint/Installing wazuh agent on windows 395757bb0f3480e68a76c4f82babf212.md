@@ -57,8 +57,8 @@ This solution solved my problem.
 
 Finally, my victim machine is ready to be attacked.
 
-![Windows victim Agent.png](Installing%20wazuh%20agent%20on%20windows/Windows_victim_Agent.png)
+![Windows victim Agent.png](Windows_victim_Agent.png)
 
 Also, the agent can communicate with wazuh manager.
 
-![Agent status.png](Installing%20wazuh%20agent%20on%20windows/Agent_status.png)
+![Agent status.png](Agent_status.png)

@@ -6,7 +6,7 @@ I have used the Azure student $100 offer. This offer will help me build a wazuh 
 
 The Azure Linux VM setup was straightforward. I used this youtube link [https://youtu.be/yXRJETPxCzc?si=LJ-oyDx7bxPH7ZOf](https://youtu.be/yXRJETPxCzc?si=LJ-oyDx7bxPH7ZOf) as reference point. MInor changes were made.
 
-![Azure portal.png](Setting%20Up%20Wazuh%20in%20Azure/Azure_portal.png)
+![Azure portal.png](Azure_portal.png)
 
 Most critical settings are located within the Basics, Disks, and Networking tabs. **Restrict the inbound ports to my specific public IP**
 
@@ -53,4 +53,4 @@ This channel responsible for enrollment and authorization of agents to the Wazuh
 
 At longlast, I set up an active wazuh ready for configuration and detection.
 
-![Wazuh Portal.png](Setting%20Up%20Wazuh%20in%20Azure/Wazuh_Portal.png)
+![Wazuh Portal.png](Wazuh_Portal.png)

@@ -92,4 +92,4 @@ Steps followed:
 
 By using the docker engine, I have deployed a fully functional Kali Linux environment that consumes a less hardware resources.
 
-![Kali Image.png](Building%20Kali-linux%20docker%20Image/Kali_Image.png)
+![Kali Image.png](Kali_Image.png)
