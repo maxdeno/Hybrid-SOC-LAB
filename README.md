@@ -4,7 +4,7 @@
 This project documents the foundational setup and implementation of a cloud-based Security Operations Center (SOC) lab environment. The objective is to provision a functional monitoring infrastructure and deploy security agents on target endpoints to establish a baseline for network and host-level visibility, logging, and event correlation.
 
 ---
-![Lab-structure.png](Lab structure.png)
+![Lab-structure.png](Lab%20structure.png)
 
 ## 🏗️ Phase 1: Infrastructure & SIEM Deployment
 
