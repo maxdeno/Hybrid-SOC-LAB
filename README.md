@@ -10,7 +10,7 @@ As the diagram shows, the Kali Linux machine will attack windows services. The w
 
 I, the SOC analyst, will create rules for detection ensuring that no event goes without being detected. Additionally, I will implement mitigation strategies to harden my windows victim machine.
 
-# The implementation phases:
+*The implementation phases:*
 
 ## 🏗️ Phase 1: Infrastructure & SIEM Deployment
 
