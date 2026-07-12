@@ -34,3 +34,13 @@ Configuring telemetry generation on a target Windows endpoint to simulate a corp
 * **Agent Deployment:** Step-by-step installation of the MSI package via command-line or the GUI Agent Manager utility.
 * **Enrollment & Handshake:** Authenticating the agent with the Azure-hosted Wazuh manager over secure ports (1514/1515).
 * **Telemetry Verification:** Checking local logs (`ossec.log`) and the main Wazuh dashboard to confirm real-time event streaming.
+
+---
+
+## 🔍 Phase 3: Advanced Endpoint Telemetry
+
+### [Deploying Sysmon & SIEM Integration](./03_Sysmon_Integration/Sysmon_Integration.md)
+Enhancing Windows endpoint visibility by deploying System Monitor (Sysmon) to capture granular system-level activity and forwarding it to the SIEM.
+* **Sysmon Deployment:** Installing Sysmon as a persistent Windows service to log deep system activity, including process creations, early boot activity, and raw disk access.
+* **Tuning & Configuration:** Applying community-driven rulesets (like the SwiftOnSecurity configuration) to filter noise and prioritize high-fidelity security events, mapping process hashes (SHA1/SHA256) and GUIDs.
+* **SIEM Pipeline:** Modifying the Wazuh agent configuration (`ossec.conf`) to ingest the `Microsoft-Windows-Sysmon/Operational` event channel and validating telemetry parsing (Event IDs 1 and 3) within the Wazuh Threat Hunting Dashboard.
