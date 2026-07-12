@@ -29,7 +29,7 @@ Containerizing the adversary environment to create a lightweight, disposable, an
 
 ## 🛡️ Phase 2: Endpoint Monitoring
 
-### [Installing Wazuh Agent on Windows VM](./2_Endpoints/Windows_Agent.md)
+### [Installing Wazuh Agent on Windows VM](./2_Endpoint/Windows_Agent.md)
 Configuring telemetry generation on a target Windows endpoint to simulate a corporate workstation environment.
 * **Agent Deployment:** Step-by-step installation of the MSI package via command-line or the GUI Agent Manager utility.
 * **Enrollment & Handshake:** Authenticating the agent with the Azure-hosted Wazuh manager over secure ports (1514/1515).
