@@ -14,13 +14,13 @@ I, the SOC analyst, will create rules for detection ensuring that no event goes 
 
 ## 🏗️ Phase 1: Infrastructure & SIEM Deployment
 
-### [Setting Up Wazuh in Azure](./01_Infrastructure/Azure_Provisioning.md)
+### [Setting Up Wazuh in Azure](./1_Infrastructure/Azure_Provisioning.md)
 Detailed procedures for provisioning the telemetry hub within Microsoft Azure.
 * **VM Provisioning:** Configuring a Ubuntu Linux instance with optimized compute resource allocations to support the Wazuh indexer, manager, and dashboard components.
 * **Network Controls:** Implementation of Azure Network Security Groups (NSGs) to restrict inbound/outbound traffic, securing management interfaces (SSH, HTTPS) to specific source IPs.
 * **Stack Initialization:** Step-by-step installation and health verification of the core Wazuh services.
 
-### [Building a Kali Linux Docker Image](./1 Infrastructure/Kali_Docker.md)
+### [Building a Kali Linux Docker Image](./1_Infrastructure/Kali_Docker.md)
 Containerizing the adversary environment to create a lightweight, disposable, and reproducible attack platform.
 * **Dockerfile Design:** Customizing a minimal Kali Linux base image with essential penetration testing tools.
 * **Network Isolation:** Configuring Docker networking to allow the container to route traffic towards target endpoints while maintaining proper operational boundaries.
